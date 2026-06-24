@@ -18,4 +18,4 @@
   |  Make.com / n8n ดักจับ   | ──────────────────────────────────────────────┘                 | ได้ไฟล์สำเร็จรูป .mp4    | ➔  | 💬 LINE MyShop API      |
   |  ดึงข้อความ/รูปภาพดิบ    |                                                                  | (ส่งกลับเข้ามือถือ)     |    | (ส่ง Broadcast ลูกค้า)  |
   +-------------------------+                                                                  +-------------------------+    +-------------------------+
-# https-github.com-new-owner-avocado-corp-template_owner-avocado-corp-template_name-octo-repo
+# https-github.com-new-owner-avocado-corp-template_owner-avocado-corp-template_name-octo-repo93d78f8d0e0a53e3047d81faf421ba033be8cc33
